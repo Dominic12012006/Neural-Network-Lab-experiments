@@ -1,0 +1,5 @@
+# Dependencies used by the experiment scripts in this folder.
+tensorflow
+scikit-learn
+matplotlib
+numpy
