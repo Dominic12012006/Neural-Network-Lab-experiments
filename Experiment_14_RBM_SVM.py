@@ -7,6 +7,10 @@ Install dependencies:
 Some experiments may use only a subset of these packages.
 """
 
+import numpy as np
+import matplotlib.pyplot as plt
+
+
 def experiment_14_rbm_svm():
     from sklearn.datasets import load_digits
     from sklearn.model_selection import train_test_split

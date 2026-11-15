@@ -7,6 +7,10 @@ Install dependencies:
 Some experiments may use only a subset of these packages.
 """
 
+import numpy as np
+import matplotlib.pyplot as plt
+
+
 def experiment_10_vgg16():
     import tensorflow as tf
     from tensorflow.keras import layers, models
